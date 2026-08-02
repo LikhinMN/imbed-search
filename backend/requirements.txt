@@ -1,0 +1,27 @@
+# Web framework
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+
+# Configuration
+pydantic-settings>=2.2.0
+
+# Embedding models
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.40.0
+open_clip_torch>=2.24.0
+
+# Image processing
+Pillow>=10.3.0
+
+# Vector DB client
+qdrant-client>=1.9.0,<1.17.0
+
+# HTTP (for ingestion script)
+requests>=2.31.0
+
+# Progress bar (ingestion script)
+tqdm>=4.66.0
+
+# Optional — accelerate for faster HF model loading
+accelerate>=0.30.0
